@@ -1729,4 +1729,43 @@
   <data name="Headphones_Setting_Aap_DigitalCrown.Description" xml:space="preserve">
     <value>Выберите направление вращения Digital Crown для увеличения громкости.</value>
   </data>
+  <data name="Headphones_Setting_Aap_AdaptiveNoise.Description" xml:space="preserve">
+    <value>Чем выше значение, тем сильнее подавляется фоновый шум.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_OffMode.Description" xml:space="preserve">
+    <value>Позволяет переключиться в режим «Выключено».</value>
+  </data>
+  <data name="Headphones_Setting_Aap_PressAndHoldRight.Description" xml:space="preserve">
+    <value>Задайте действие при длительном нажатии.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_PressAndHoldLeft.Description" xml:space="preserve">
+    <value>Задайте действие при длительном нажатии.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_OptimizedCharge.Description" xml:space="preserve">
+    <value>Помогает уменьшить износ аккумулятора, ограничивая максимальный уровень заряда.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_SleepDetection.Description" xml:space="preserve">
+    <value>Автоматически приостанавливает воспроизведение аудио, когда вы засыпаете.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_VolumeSwipe.Description" xml:space="preserve">
+    <value>Регулировать громкость жестами вверх и вниз по сенсорной панели.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_VolumeSwipeLength.Description" xml:space="preserve">
+    <value>Настройте длину жеста, необходимую для изменения громкости.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_KeyIRK.Description" xml:space="preserve">
+    <value>Если вы не знаете назначение этого ключа, никому его не сообщайте.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_KeyENC.Description" xml:space="preserve">
+    <value>Если вы не знаете назначение этого ключа, никому его не сообщайте.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_DoubleTap_Right.Description" xml:space="preserve">
+    <value>Задайте действие при двойном касании.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_DoubleTap_Left.Description" xml:space="preserve">
+    <value>Задайте действие при двойном касании.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_EndCallMuteMic.Description" xml:space="preserve">
+    <value>Настройте управление звонками с помощью нажатий.</value>
+  </data>
 </root>
