@@ -743,7 +743,7 @@
     <value>Conecta tus auriculares para más personalizaciones</value>
   </data>
   <data name="Headphones_Setting_Airoha_ChipFirmware.Header" xml:space="preserve">
-    <value>Chip</value>
+    <value>Procesador</value>
   </data>
   <data name="Headphones_Setting_Airoha_NoiseCancellation_Filter_Item_Traffic.Text" xml:space="preserve">
     <value>Tráfico</value>
@@ -1622,5 +1622,98 @@
   </data>
   <data name="Headphones_Setting_Aap_SteamControl_Item_ModeNoiseCancellation.Text" xml:space="preserve">
     <value>Cancelación de ruido</value>
+  </data>
+  <data name="Headphones_Setting_Aap_AdaptiveNoise.Description" xml:space="preserve">
+    <value>Cuanto mayor sea el volumen, menos ruido de fondo escucharás.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_OffMode.Description" xml:space="preserve">
+    <value>Te permite cambiar al modo desactivado.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_PressAndHoldRight.Description" xml:space="preserve">
+    <value>Configura la acción que se realiza al mantener presionado.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_PressAndHoldLeft.Description" xml:space="preserve">
+    <value>Configura la acción que se realiza al mantener presionado.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_OptimizedCharge.Description" xml:space="preserve">
+    <value>Ayuda a reducir el desgaste de la batería al limitar su nivel de carga.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_SleepDetection.Description" xml:space="preserve">
+    <value>Pausa automáticamente la reproducción de audio cuando te quedas dormido.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_VolumeSwipe.Description" xml:space="preserve">
+    <value>Ajusta el volumen deslizando el dedo hacia arriba o hacia abajo sobre el control táctil.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_VolumeSwipeLength.Description" xml:space="preserve">
+    <value>Ajusta la distancia que debes deslizar el dedo para cambiar el volumen.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_KeyIRK.Header" xml:space="preserve">
+    <value>Clave de resolución de identidad</value>
+  </data>
+  <data name="Headphones_Setting_Aap_KeyIRK.Description" xml:space="preserve">
+    <value>Si no sabes para qué sirve esta clave, mantenla en privado y no la compartas.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_KeyENC.Header" xml:space="preserve">
+    <value>clave de cifrado</value>
+  </data>
+  <data name="Headphones_Setting_Aap_KeyENC.Description" xml:space="preserve">
+    <value>Si no sabes para qué sirve esta clave, mantenla en privado y no la compartas.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_Key_Button_Copy.Content" xml:space="preserve">
+    <value>Copiar</value>
+  </data>
+  <data name="Headphones_Setting_Aap_DigitalCrown.Description" xml:space="preserve">
+    <value>Elige en qué dirección girar la Digital Crown para subir el volumen.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_DoubleTap_Right.Description" xml:space="preserve">
+    <value>Configura la acción que se realiza al tocar dos veces.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_DoubleTap_Left.Description" xml:space="preserve">
+    <value>Configura la acción que se realiza al tocar dos veces.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_EndCallMuteMic.Description" xml:space="preserve">
+    <value>Personaliza las acciones al presionar durante las llamadas.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_StemControl.Header" xml:space="preserve">
+    <value>Reasignar controles</value>
+  </data>
+  <data name="Headphones_Setting_Aap_StemControl.Description" xml:space="preserve">
+    <value>Activa esta opción para asignar nuevas acciones a los auriculares izquierdo y derecho.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_StemControl_Left_Single.Header" xml:space="preserve">
+    <value>Izquierdo: una pulsación</value>
+  </data>
+  <data name="Headphones_Setting_Aap_StemControl_Left_Double.Header" xml:space="preserve">
+    <value>Izquierdo: dos pulsaciones</value>
+  </data>
+  <data name="Headphones_Setting_Aap_StemControl_Left_Triple.Header" xml:space="preserve">
+    <value>Izquierdo: triple pulsación</value>
+  </data>
+  <data name="Headphones_Setting_Aap_StemControl_Left_Long.Header" xml:space="preserve">
+    <value>Izquierdo: pulsación larga</value>
+  </data>
+  <data name="Headphones_Setting_Aap_StemControl_Right_Single.Header" xml:space="preserve">
+    <value>Derecho: una pulsación</value>
+  </data>
+  <data name="Headphones_Setting_Aap_StemControl_Right_Double.Header" xml:space="preserve">
+    <value>Derecho: dos pulsaciones</value>
+  </data>
+  <data name="Headphones_Setting_Aap_StemControl_Right_Triple.Header" xml:space="preserve">
+    <value>Derecho: triple pulsación</value>
+  </data>
+  <data name="Headphones_Setting_Aap_StemControl_Right_Long.Header" xml:space="preserve">
+    <value>Derecho: pulsación larga</value>
+  </data>
+  <data name="Headphones_Setting_Aap_SteamControl_Item_None.Text" xml:space="preserve">
+    <value>Sin acción</value>
+  </data>
+  <data name="Headphones_Setting_Aap_SteamControl_Item_Stop.Text" xml:space="preserve">
+    <value>Detener</value>
+  </data>
+  <data name="Headphones_Setting_Aap_SteamControl_Item_MuteAudio.Text" xml:space="preserve">
+    <value>Silenciar audio</value>
+  </data>
+  <data name="Headphones_Setting_Aap_SteamControl_Item_MuteMicrophone.Text" xml:space="preserve">
+    <value>Silenciar micrófono</value>
   </data>
 </root>
