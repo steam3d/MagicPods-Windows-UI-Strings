@@ -103,7 +103,7 @@
     <value>Ignore</value>
   </data>
   <data name="Headphones_State_Searching_Header.Text" xml:space="preserve">
-    <value>Searching AirPods</value>
+    <value>Searching for AirPods</value>
   </data>
   <data name="Headphones_Setting_AutoPause.Description" xml:space="preserve">
     <value>Pause playback after disconnecting headphones.</value>
@@ -112,7 +112,7 @@
     <value>Search for applications</value>
   </data>
   <data name="Welcome_Text4.Text" xml:space="preserve">
-    <value>Customize each of headphones individually to suit your preferences</value>
+    <value>Customize each pair of headphones to suit your preferences</value>
   </data>
   <data name="Headphones_Setting_EarDetection_PlayPause.Description" xml:space="preserve">
     <value>The playback pauses when one AirPod is removed or stops when both are removed.</value>
@@ -189,7 +189,7 @@
     <value>Auto connect</value>
   </data>
   <data name="Headphones_Setting_AutoConnect.Description" xml:space="preserve">
-    <value>Automatically connect to AirPods when you take the right or left AirPods out of the case.</value>
+    <value>Automatically connect to your AirPods when you take either AirPod out of the case.</value>
   </data>
   <data name="Settings_Popup_Tip2.Title" xml:space="preserve">
     <value>Tip</value>
@@ -204,13 +204,13 @@
     <value>Auto play</value>
   </data>
   <data name="Headphones_Setting_AutoPlay.Description" xml:space="preserve">
-    <value>Send the "Play" command after connecting the headphones. If there are no open players Windows will ignore the command.</value>
+    <value>Send the "Play" command after connecting the headphones. If no media player is open, Windows ignores the command.</value>
   </data>
   <data name="Settings_Popup_Tip2.ActionButtonContent" xml:space="preserve">
     <value>Apply</value>
   </data>
   <data name="Notification_ConnectionError" xml:space="preserve">
-    <value>Connect to headphones failed. Try to connect manually.</value>
+    <value>Could not connect to your headphones. Try connecting manually.</value>
   </data>
   <data name="Welcome_Text1.Text" xml:space="preserve">
     <value>Add AirPods to the list of Windows Bluetooth devices</value>
@@ -264,10 +264,10 @@
     <value>Tap or click here to customize</value>
   </data>
   <data name="Headphones_State_MultipleConnection_Header.Text" xml:space="preserve">
-    <value>Multiple connection</value>
+    <value>Multiple connections</value>
   </data>
   <data name="Headphones_State_MultipleConnection_Description.Text" xml:space="preserve">
-    <value>Two or more headphones connected, leave only one connected</value>
+    <value>Disconnect all but one pair of headphones</value>
   </data>
   <data name="Text_Connect" xml:space="preserve">
     <value>Connect</value>
@@ -361,13 +361,13 @@
     <comment>{0} will be replaced with a number</comment>
   </data>
   <data name="Headphones_Setting_EarDetection_Both.Description" xml:space="preserve">
-    <value>The playback pauses and the volume decreases when you remove one AirPods from your ear, or stops and the volume restores when you remove both AirPods.</value>
+    <value>When you remove one AirPod, playback pauses and the volume decreases. When you remove both AirPods, playback stops and the volume returns to its previous level.</value>
   </data>
   <data name="Headphones_Setting_SwitchAudioOutput.Description" xml:space="preserve">
-    <value>Switch audio from AirPods to default speakers when both AirPods are out of ear.</value>
+    <value>Switch audio from your AirPods to the default speakers when you take both AirPods out of your ears.</value>
   </data>
   <data name="Dialog_NotificationsDenied" xml:space="preserve">
-    <value>Feature "VoiceOver notification" is turned off, can't get access to notifications. Please open "Privacy and notifications", allow notifications access, then turn on "VoiceOver notification".</value>
+    <value>"VoiceOver notifications" is off because MagicPods cannot access your notifications. Open "Privacy and notifications", allow access to notifications, then turn on "VoiceOver notifications".</value>
   </data>
   <data name="Settings_AppSettings_Language_DefaultSystem.Text" xml:space="preserve">
     <value>Use system language</value>
@@ -382,7 +382,7 @@
     <value>Low battery notification</value>
   </data>
   <data name="Headphones_HelpMessage_NoPairedHeadphones_Description.Text" xml:space="preserve">
-    <value>Pair headphones to computer and restart the application</value>
+    <value>Pair your headphones with your computer and restart the application</value>
   </data>
   <data name="Headphones_HelpMessage_BluetoothInitializationError_Header.Text" xml:space="preserve">
     <value>Bluetooth adapter initialization error</value>
@@ -424,7 +424,7 @@
     <value>Connect a Bluetooth adapter with Bluetooth LE support and restart the application</value>
   </data>
   <data name="Notification_AudioStreaming_DeviceConnectionError" xml:space="preserve">
-    <value>Failed to connect streaming device. Make sure Bluetooth is enabled on streaming device.</value>
+    <value>Could not connect to the streaming device. Make sure Bluetooth is enabled on the device.</value>
   </data>
   <data name="Headphones_Settings_HfpBattery_Header.Text" xml:space="preserve">
     <value>Show battery percentage</value>
@@ -439,7 +439,7 @@
     <value>Show window</value>
   </data>
   <data name="Settings_Popup_Setting_ShowPopup.Description" xml:space="preserve">
-    <value>Show or hide pop-up window like on iPhone, when you open the case.</value>
+    <value>Show or hide the iPhone-style pop-up window when you open the case.</value>
   </data>
   <data name="Settings_CustomizePopup_Setting_Size.Header" xml:space="preserve">
     <value>Window size</value>
@@ -604,7 +604,7 @@
     <value>Translate, edit or add new languages</value>
   </data>
   <data name="Settings_AudioStreaming_Setting_StreamingDevice.Description" xml:space="preserve">
-    <value>Stream audio from Bluetooth devices to PC. The PC acts as a Bluetooth speaker.</value>
+    <value>Stream audio from Bluetooth devices to your PC. Your PC acts as a Bluetooth speaker.</value>
   </data>
   <data name="Settings_AudioStreaming_Header.Header" xml:space="preserve">
     <value>Audio streaming</value>
@@ -616,7 +616,7 @@
     <value>Auto mute</value>
   </data>
   <data name="Settings_AudioStreaming_Setting_AutoMute.Description" xml:space="preserve">
-    <value>Mute streaming device audio when sound out changed to PC speakers.</value>
+    <value>Mute audio from the streaming device when the audio output switches to the PC speakers.</value>
   </data>
   <data name="Settings_AudioStreaming_Setting_StreamingDevice.Header" xml:space="preserve">
     <value>Streaming device</value>
@@ -625,7 +625,7 @@
     <value>Sound output</value>
   </data>
   <data name="Settings_SoundOutput_Setting_ShowPopup.Description" xml:space="preserve">
-    <value>Show pop-up window when sound output changed.</value>
+    <value>Show a pop-up window when the sound output changes.</value>
   </data>
   <data name="Settings_StyleOptions_TopCenter.Text" xml:space="preserve">
     <value>Center top</value>
@@ -649,7 +649,7 @@
     <value>VoiceOver notifications from these senders</value>
   </data>
   <data name="Configure_VoiceOver_Icon_ChooseApps_ShowAll_Help.[using:Windows.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve">
-    <value>Not all applications from the list can send notifications, some applications may not be in the list.</value>
+    <value>Some apps on the list cannot send notifications. Other apps may be missing from the list.</value>
   </data>
   <data name="Configure_VoiceOver_Setting_ChooseApps_SelectAll.Header" xml:space="preserve">
     <value>VoiceOver all notifications</value>
@@ -709,7 +709,7 @@
     <value>Indoor</value>
   </data>
   <data name="Headphones_Setting_Airoha_EMP.Description" xml:space="preserve">
-    <value>Lets you connect two devices at once to your headphones. Required AirPods factory reset to apply.</value>
+    <value>Connect your headphones to two devices at once. A factory reset of your AirPods is required for the change to take effect.</value>
   </data>
   <data name="Headphones_Setting_Airoha_HeadTracking_Item_Off.Text" xml:space="preserve">
     <value>Off</value>
@@ -790,10 +790,10 @@
     <value>Long press</value>
   </data>
   <data name="Headphones_Setting_Airoha_PressSpeed.Description" xml:space="preserve">
-    <value>Adjust the speed required to press the Left AirPod and the right AirPod twice or three times.</value>
+    <value>Adjust how quickly you need to press the left or right AirPod two or three times.</value>
   </data>
   <data name="Headphones_Setting_Airoha_LongPress.Description" xml:space="preserve">
-    <value>Adjust the time of press and hold the left AirPod and the right AirPod.</value>
+    <value>Adjust how long you need to press and hold the left or right AirPod.</value>
   </data>
   <data name="Headphones_Setting_Aap_NoiseControl_Item_Transparency.Text" xml:space="preserve">
     <value>Transparency</value>
@@ -971,7 +971,7 @@
     <value>Voice audio is prioritized; ambient noise is suppressed.</value>
   </data>
   <data name="Headphones_Setting_Sony_SaveAmbientSettings.Description" xml:space="preserve">
-    <value>Store ambient sound settings in headphones memory.</value>
+    <value>Save ambient sound settings to the headphones' memory.</value>
   </data>
   <data name="Preferences_Setting_Startup_ContentDialog_DisabledByPolicy.Content" xml:space="preserve">
     <value>The application cannot start due to Group Policy restrictions or device incompatibility.</value>
@@ -1268,7 +1268,7 @@
     <value>This font is unable to be located</value>
   </data>
   <data name="Hotkeys_Bluetooth_Header.Header" xml:space="preserve">
-    <value>Wireless bluetooth connecton</value>
+    <value>Bluetooth</value>
   </data>
   <data name="Hotkeys_Headphones_NoiseControl_Setting.Description" xml:space="preserve">
     <value>Executing the hotkey iterates through ANC state machine profiles, contingent on the availability of "{0}" within the device configuration.</value>
@@ -1382,7 +1382,7 @@
     <value>Pressing the hotkey activates this mode if "{0}" is available in the headphone settings and the selected mode is supported.</value>
   </data>
   <data name="Hotkeys_Headphones_NoiseControl_Set_NoiseCancellation_Setting.Header" xml:space="preserve">
-    <value>Acticate noise cancellation</value>
+    <value>Activate noise cancellation</value>
   </data>
   <data name="Headphones_Setting_Aap_PressAndHold_Item_VoiceAssistant.Text" xml:space="preserve">
     <value>Voice assistant</value>
@@ -1417,4 +1417,40 @@
   <data name="Headphones_Setting_Aap_SteamControl_Item_ModeNoiseCancellation.Text" xml:space="preserve">
     <value>Noise cancellation</value>
   </data>
-</root>
+  <data name="Hotkeys_Headphones_NoiseControl_Set_NoiseCancellation_Setting.Description" xml:space="preserve">
+    <value>Pressing the hotkey activates this mode if "{0}" is available in the headphone settings and your headphones support the mode.</value>
+  </data>
+  <data name="Headphones_Setting_CycleBetweenHotkey.Header" xml:space="preserve">
+    <value>Hotkey-based noise control</value>
+  </data>
+  <data name="Headphones_Setting_CycleBetweenHotkey.Description" xml:space="preserve">
+    <value>Use the "{0}" hotkey to cycle through the configured noise control modes.</value>
+  </data>
+  <data name="Headphones_Setting_AppleH2ChipNotice.Description" xml:space="preserve">
+    <value>How the H2 chip affects certain features</value>
+  </data>
+  <data name="Headphones_Setting_Beats_ActivateHeartRate.Description" xml:space="preserve">
+    <value>To measure your heart rate, wear both earbuds and activate the sensor. Then use compatible fitness equipment to connect to "{0}".</value>
+  </data>
+  <data name="Headphones_Setting_Beats_PressAndHoldAnc.Description" xml:space="preserve">
+    <value>Choose which noise control modes to cycle through when the press-and-hold action is set to "{0}".</value>
+  </data>
+  <data name="Headphones_Setting_Aap_PressAndHoldRight.Description" xml:space="preserve">
+    <value>Choose what happens when you press and hold this earbud.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_PressAndHoldLeft.Description" xml:space="preserve">
+    <value>Choose what happens when you press and hold this earbud.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_DoubleTap_Right.Description" xml:space="preserve">
+    <value>Choose what happens when you double-tap this earbud.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_DoubleTap_Left.Description" xml:space="preserve">
+    <value>Choose what happens when you double-tap this earbud.</value>
+  </data>
+  <data name="Headphones_Setting_Beats_CaseSoundsVolume.Header" xml:space="preserve">
+    <value>Volume of case sounds</value>
+  </data>
+  <data name="License_ProductKeyMismatch.Text" xml:space="preserve">
+    <value>Your product key doesn't match the one in this license key. Please try a different license key.</value>
+  </data>
+</root>
