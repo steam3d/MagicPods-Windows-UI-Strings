@@ -1566,7 +1566,7 @@
     <value>充电盒音效音量</value>
   </data>
   <data name="License_ProductKeyMismatch.Text" xml:space="preserve">
-    <value>产品密钥与许可证中的产品密钥不匹配。清尝试使用另一个产品密钥。</value>
+    <value>产品密钥与许可证中的产品密钥不匹配。请尝试使用另一个产品密钥。</value>
   </data>
   <data name="Headphones_Setting_Aap_AdaptiveNoise.Header" xml:space="preserve">
     <value>聆听模式：自适应</value>
@@ -1681,5 +1681,11 @@
   </data>
   <data name="Headphones_Setting_Aap_KeyIRK.Header" xml:space="preserve">
     <value>IRK 密钥</value>
+  </data>
+  <data name="Headphones_Setting_Aap_OffMode.Description" xml:space="preserve">
+    <value>允许切换到关闭模式。</value>
+  </data>
+  <data name="Headphones_Setting_Aap_PressAndHoldRight.Description" xml:space="preserve">
+    <value>设置长按时执行的操作。</value>
   </data>
 </root>
