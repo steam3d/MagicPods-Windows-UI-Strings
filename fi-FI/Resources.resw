@@ -1593,4 +1593,124 @@
   <data name="Headphones_Setting_Aap_SteamControl_Item_ModeNoiseCancellation.Text" xml:space="preserve">
     <value>Melunvaimennus</value>
   </data>
-</root>
+  <data name="Headphones_Setting_Aap_AdaptiveNoise.Header" xml:space="preserve">
+    <value>Mukautuva kuuntelutila</value>
+  </data>
+  <data name="Headphones_Setting_Aap_AdaptiveNoise.Description" xml:space="preserve">
+    <value>Mitä korkeampi taso on, sitä vähemmän taustamelua kuulet.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_OffMode.Description" xml:space="preserve">
+    <value>Mahdollistaa kytkemisen Pois-tilaan.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_PressAndHoldRight.Description" xml:space="preserve">
+    <value>Määrittää toiminnon, joka suoritetaan painettaessa ja pidettäessä pohjassa.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_PressAndHoldLeft.Description" xml:space="preserve">
+    <value>Määrittää toiminnon, joka suoritetaan painettaessa ja pidettäessä pohjassa.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_EQLow.Header" xml:space="preserve">
+    <value>Matala</value>
+  </data>
+  <data name="Headphones_Setting_Aap_EQMid.Header" xml:space="preserve">
+    <value>Keskitaso</value>
+  </data>
+  <data name="Headphones_Setting_Aap_EQHigh.Header" xml:space="preserve">
+    <value>Korkea</value>
+  </data>
+  <data name="Headphones_Setting_Aap_OptimizedCharge.Description" xml:space="preserve">
+    <value>Auttaa vähentämään akun kulumista rajoittamalla akun latausmäärää.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_SleepDetection.Description" xml:space="preserve">
+    <value>Keskeyttää äänen automaattisesti, kun nukahdat.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_VolumeSwipe.Header" xml:space="preserve">
+    <value>Äänenvoimakkuuden pyyhkäisyele</value>
+  </data>
+  <data name="Headphones_Setting_Aap_VolumeSwipe.Description" xml:space="preserve">
+    <value>Säädä äänenvoimakkuutta pyyhkäisemällä kosketussäädintä ylös- tai alaspäin.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_VolumeSwipeLength.Header" xml:space="preserve">
+    <value>Pyyhkäisyn pituus</value>
+  </data>
+  <data name="Headphones_Setting_Aap_VolumeSwipeLength.Description" xml:space="preserve">
+    <value>Säädä, kuinka pitkälle sinun täytyy pyyhkäistä muuttaaksesi äänenvoimakkuutta.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_VolumeSwipeLength_Item_Default.Text" xml:space="preserve">
+    <value>Oletus</value>
+  </data>
+  <data name="Headphones_Setting_Aap_VolumeSwipeLength_Item_Longer.Text" xml:space="preserve">
+    <value>Pidempi</value>
+  </data>
+  <data name="Headphones_Setting_Aap_VolumeSwipeLength_Item_Longest.Text" xml:space="preserve">
+    <value>Pisin</value>
+  </data>
+  <data name="Headphones_Setting_Aap_KeyIRK.Header" xml:space="preserve">
+    <value>IRK-avain (Identity Resolving Key)</value>
+  </data>
+  <data name="Headphones_Setting_Aap_KeyIRK.Description" xml:space="preserve">
+    <value>Jos et ole varma, mihin tätä avainta käytetään, pidä se yksityisenä äläkä jaa sitä.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_KeyENC.Header" xml:space="preserve">
+    <value>ENC-avain (Salausavain)</value>
+  </data>
+  <data name="Headphones_Setting_Aap_KeyENC.Description" xml:space="preserve">
+    <value>Jos et ole varma, mihin tätä avainta käytetään, pidä se yksityisenä äläkä jaa sitä.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_Key_Button_Copy.Content" xml:space="preserve">
+    <value>Kopioi</value>
+  </data>
+  <data name="Headphones_Setting_Aap_DigitalCrown.Description" xml:space="preserve">
+    <value>Valitse, mihin suuntaan Digital Crownia käännetään äänenvoimakkuuden lisäämiseksi.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_DoubleTap_Right.Description" xml:space="preserve">
+    <value>Määrittää toiminnon, joka suoritetaan kaksoisnapautettaessa.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_DoubleTap_Left.Description" xml:space="preserve">
+    <value>Määrittää toiminnon, joka suoritetaan kaksoisnapautettaessa.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_EndCallMuteMic.Description" xml:space="preserve">
+    <value>Mukauta painallustoimintoja puheluiden aikana.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_StemControl.Header" xml:space="preserve">
+    <value>Määritä säätimet uudelleen</value>
+  </data>
+  <data name="Headphones_Setting_Aap_StemControl.Description" xml:space="preserve">
+    <value>Ota käyttöön määrittääksesi uusia toimintoja vasemmalle ja oikealle kuulokkeelle.</value>
+  </data>
+  <data name="Headphones_Setting_Aap_StemControl_Left_Single.Header" xml:space="preserve">
+    <value>Vasen: yksi painallus</value>
+  </data>
+  <data name="Headphones_Setting_Aap_StemControl_Left_Double.Header" xml:space="preserve">
+    <value>Vasen: kaksoispainallus</value>
+  </data>
+  <data name="Headphones_Setting_Aap_StemControl_Left_Triple.Header" xml:space="preserve">
+    <value>Vasen: kolmoispainallus</value>
+  </data>
+  <data name="Headphones_Setting_Aap_StemControl_Left_Long.Header" xml:space="preserve">
+    <value>Vasen: pitkä painallus</value>
+  </data>
+  <data name="Headphones_Setting_Aap_StemControl_Right_Single.Header" xml:space="preserve">
+    <value>Oikea: yksi painallus</value>
+  </data>
+  <data name="Headphones_Setting_Aap_StemControl_Right_Double.Header" xml:space="preserve">
+    <value>Oikea: kaksoispainallus</value>
+  </data>
+  <data name="Headphones_Setting_Aap_StemControl_Right_Triple.Header" xml:space="preserve">
+    <value>Oikea: kolmoispainallus</value>
+  </data>
+  <data name="Headphones_Setting_Aap_StemControl_Right_Long.Header" xml:space="preserve">
+    <value>Oikea: pitkä painallus</value>
+  </data>
+  <data name="Headphones_Setting_Aap_SteamControl_Item_None.Text" xml:space="preserve">
+    <value>Ei toimintoa</value>
+  </data>
+  <data name="Headphones_Setting_Aap_SteamControl_Item_Stop.Text" xml:space="preserve">
+    <value>Pysäytä</value>
+  </data>
+  <data name="Headphones_Setting_Aap_SteamControl_Item_MuteAudio.Text" xml:space="preserve">
+    <value>Äänen mykistys</value>
+  </data>
+  <data name="Headphones_Setting_Aap_SteamControl_Item_MuteMicrophone.Text" xml:space="preserve">
+    <value>Mikrofonin mykistys</value>
+  </data>
+</root>
